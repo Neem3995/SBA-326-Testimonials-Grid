@@ -1,0 +1,52 @@
+@import url("https://fonts.googleapis.com/css2?family=Barlow+Semi+Condensed:wght@500;600&display=swap");
+
+/* setting up the page */
+body {
+  min-width: 320px;
+  background-color: hsl(210, 46%, 95%);
+  font-family: "Barlow Semi Condensed", sans-serif;
+  font-weight: 500;
+}
+
+.testimonials-grid {
+  width: 100%;
+  max-width: 1140px;
+  margin-right: auto;
+  margin-left: auto;
+}
+
+.testimonial-card {
+  font-size: 13px;
+}
+
+.testimonial-card .card-body {
+  padding: 32px !important;
+}
+
+.testimonial-name {
+  font-size: 13px;
+  font-weight: 500;
+  line-height: 1.1;
+}
+
+.testimonial-status {
+  font-size: 11px;
+  line-height: 1.1;
+  opacity: 0.5;
+}
+
+.testimonial-heading {
+  color: inherit;
+  position: relative;
+  z-index: 1;
+}
+
+.testimonial-quote {
+  color: inherit;
+  line-height: 1.4;
+  opacity: 0.7;
+}
+
+.testimonial-quote p {
+  margin-bottom: 0;
+}
