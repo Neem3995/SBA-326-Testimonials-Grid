@@ -15,6 +15,12 @@ body {
   margin-left: auto;
 }
 
+.testimonials-grid,
+.testimonials-grid .row {
+  --bs-gutter-x: 2rem;
+  --bs-gutter-y: 2rem;
+}
+
 .testimonial-card {
   font-size: 13px;
 }
@@ -91,4 +97,22 @@ body {
 
 .testimonial-quote p {
   margin-bottom: 0;
+}
+
+/* changing the spacing for different screen sizes */
+@media (min-width: 1200px) {
+  .testimonials-grid,
+  .testimonials-grid .row {
+    --bs-gutter-y: 1.5rem;
+  }
+}
+
+@media (max-width: 575px) {
+  main.container {
+    padding: 75px 20px !important;
+  }
+
+  .testimonial-daniel {
+    background-position: top right 24px;
+  }
 }
