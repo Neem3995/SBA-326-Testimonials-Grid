@@ -23,6 +23,48 @@ body {
   padding: 32px !important;
 }
 
+/* changing the card colors */
+.testimonial-daniel {
+  color: hsl(0, 0%, 100%);
+  background-color: hsl(263, 55%, 52%);
+  background-image: url("./images/bg-pattern-quotation.svg");
+  background-repeat: no-repeat;
+  background-position: top right 80px;
+}
+
+.testimonial-jonathan {
+  color: hsl(0, 0%, 100%);
+  background-color: hsl(217, 19%, 35%);
+}
+
+.testimonial-patrick {
+  color: hsl(0, 0%, 100%);
+  background-color: hsl(219, 29%, 14%);
+}
+
+.testimonial-jeanette,
+.testimonial-kira {
+  color: hsl(217, 19%, 35%);
+  background-color: hsl(0, 0%, 100%);
+}
+
+/* fixing the profile pictures */
+.testimonial-avatar {
+  width: 28px;
+  height: 28px;
+  border: 2px solid hsla(0, 0%, 100%, 0.5);
+  object-fit: cover;
+}
+
+.testimonial-patrick .testimonial-avatar {
+  border-color: hsl(263, 55%, 52%);
+}
+
+.testimonial-jeanette .testimonial-avatar,
+.testimonial-kira .testimonial-avatar {
+  border-color: transparent;
+}
+
 .testimonial-name {
   font-size: 13px;
   font-weight: 500;
